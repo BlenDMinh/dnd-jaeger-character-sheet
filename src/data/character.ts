@@ -1,7 +1,7 @@
 // ── Character data — edit here to configure ──────────────────
 export const CHARACTER = {
   name: "Venator Dormiens",
-  level: 3,
+  level: 4,
   class: "Jaeger",
   subclass: "Absolute Chapter",
   race: "Doused Cursed-blood",
@@ -11,9 +11,9 @@ export const CHARACTER = {
   speed: 35,
   hitDice: "d8",
   stats: {
-    STRENGTH: 15,
-    DEXTERITY: 17,
-    CONSTITUTION: 14,
+    STRENGTH: 16,
+    DEXTERITY: 19,
+    CONSTITUTION: 15,
     INTELLIGENCE: 10,
     WISDOM: 13,
     CHARISMA: 10,

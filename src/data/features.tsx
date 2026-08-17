@@ -148,4 +148,16 @@ export const FEATURES: Feature[] = [
       </p>
     ),
   },
+  {
+    name: "Seasoned Survivor",
+    source: "Class",
+    description: (
+      <p>
+        Gain <strong>advantage</strong> on <strong>Investigate</strong>{" "}
+        checks to find secret passages, interpret markings or messages left
+        by others on walls or surfaces, or determine the fate of creatures
+        from blood stains and remains.
+      </p>
+    ),
+  },
 ];

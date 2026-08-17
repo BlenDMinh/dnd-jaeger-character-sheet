@@ -1475,6 +1475,32 @@ input[type="checkbox"]:checked {
   font-weight: 600;
 }
 
+/* ── Feature tables (e.g. Finisher save/condition tables) ── */
+.feature-body table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 8px;
+  font-size: 14px;
+}
+.feature-body th,
+.feature-body td {
+  padding: 4px 6px;
+  text-align: left;
+  border-bottom: 1px solid var(--b-subtle);
+}
+.feature-body th {
+  font-family: var(--f-label);
+  font-size: 12px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  color: var(--gold);
+  border-bottom: 1px solid var(--b-gold);
+}
+.feature-body tbody tr:last-child td {
+  border-bottom: none;
+}
+
 /* ══════════════════════════════════════════════════
    EQUIPMENT SECTION
 ══════════════════════════════════════════════════ */
