@@ -49,7 +49,6 @@ export function parseWeaponProperty(property: string): {
   return { atkBonus, damage, type: detectDamageType(property) };
 }
 
-let _nextId = 1;
-export function newGearId() {
-  return _nextId++;
+export function newGearId(): number {
+  return Date.now() * 1000 + Math.floor(Math.random() * 1000);
 }
